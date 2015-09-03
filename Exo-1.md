@@ -1,10 +1,9 @@
-#include <stdio.h>
-#include <stdlib.h>
+ include <stdio.h>
+ include <stdlib.h>
 
 void ft_putchar(char c)
 {
 	write(1, &c, 1)
-#include <stdio.h>
 }
 
 void ft_print_alphabet(void)
@@ -15,9 +14,7 @@ void ft_print_alphabet(void)
 	while(i < 'z')
 	{
 		ft_putchar(i);
-#include <stdio.h>
 		i++;
-#include <stdio.h>
 	}
 }
 
